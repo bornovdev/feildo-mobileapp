@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Fieldo",
+    "slug": "fieldo-mobile",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "fieldo",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#FAF4EE",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.fieldo.mobile"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FAF4EE"
+      },
+      "package": "com.fieldo.mobile"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-sqlite"
+    ]
+  }
+}

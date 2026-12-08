@@ -1,0 +1,46 @@
+export const COLORS = {
+  brand: '#83502D',
+  brandPressed: '#6D4123',
+  brandDark: '#57331B',
+  warmSurface: '#FAF4EE',
+  warmChip: '#F5EBE1',
+  warmBorder: '#E6D3C1',
+  warmBorderStrong: '#DEC6B1',
+  canvas: '#F7F8FA',
+  card: '#FFFFFF',
+  border: '#EEF0F4',
+  inputBorder: '#E5E7EB',
+  ink: '#111827',
+  inkSecondary: '#4B5563',
+  inkMuted: '#6B7280',
+  inkSubtle: '#9CA3AF',
+  green: '#16A34A',
+  greenBg: '#E7F8EE',
+  greenText: '#15803D',
+  blue: '#2563EB',
+  blueBg: '#EFF6FF',
+  purple: '#7C3AED',
+  purpleBg: '#F5F3FF',
+  red: '#DC2626',
+  redBg: '#FEF2F2',
+  redBorder: '#FECACA',
+  amber: '#B45309',
+  amberBg: '#FFFBEB',
+  amberBorder: '#FDE68A',
+} as const;
+
+export const RADII = {
+  card: 16,
+  button: 12,
+  input: 12,
+  pill: 999,
+} as const;
+
+export const SPACING = {
+  xs: 4,
+  sm: 8,
+  md: 12,
+  lg: 16,
+  xl: 20,
+  xxl: 24,
+} as const;
