@@ -1,0 +1,36 @@
+// Top-level build file where you can add configuration options common to all sub-projects/modules.
+
+buildscript {
+  repositories {
+    google()
+    mavenCentral()
+  }
+  dependencies {
+    classpath('com.android.tools.build:gradle')
+    classpath('com.facebook.react:react-native-gradle-plugin')
+    def kotlinVersion = findProperty('android.kotlinVersion')
+    classpath(kotlinVersion ? "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlinVersion" : 'org.jetbrains.kotlin:kotlin-gradle-plugin')
+  }
+}
+
+allprojects {
+  repositories {
+    google()
+    mavenCentral()
+    maven { url 'https://www.jitpack.io' }
+  }
+}
+
+subprojects { subproject ->
+  subproject.layout.buildDirectory.set(new File("C:/a/android/${subproject.name}"))
+  subproject.plugins.withId('com.android.library') {
+    subproject.android.externalNativeBuild.cmake.buildStagingDirectory = new File("C:/a/android/${subproject.name}-cxx")
+  }
+  subproject.plugins.withId('com.android.application') {
+    subproject.android.externalNativeBuild.cmake.buildStagingDirectory = new File("C:/a/android/${subproject.name}-cxx")
+    subproject.android.defaultConfig.externalNativeBuild.cmake.arguments "-DCMAKE_OBJECT_PATH_MAX=200"
+  }
+}
+
+apply plugin: "expo-root-project"
+apply plugin: "com.facebook.react.rootproject"

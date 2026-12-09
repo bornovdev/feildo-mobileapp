@@ -8,6 +8,7 @@ dist/
 *.mobileprovision
 *.orig.*
 web-build/
+*.apk
 .env
 .env.*
 !.env.example
